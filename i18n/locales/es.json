@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "title": "JobBoard — Empleos Tech Globales",
+    "description": "Encuentra trabajos tech remotos, híbridos y presenciales en más de 40 países"
+  },
+  "nav": {
+    "home": "Inicio",
+    "jobs": "Explorar empleos",
+    "postJob": "Publicar empleo"
+  },
+  "common": {
+    "search": "Buscar",
+    "filters": "Filtros",
+    "clear": "Limpiar",
+    "apply": "Aplicar",
+    "loading": "Cargando...",
+    "noResults": "No se encontraron resultados",
+    "showMore": "Mostrar más",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "page": "Página {n} de {total}",
+    "skipToContent": "Ir al contenido"
+  },
+  "home": {
+    "hero": "Encuentra tu próximo empleo tech",
+    "subtitle": "Explora miles de empleos tech en más de 40 países — remoto, híbrido o presencial.",
+    "featuredJobs": "Empleos destacados",
+    "searchPlaceholder": "Buscar empleos por título, empresa o habilidad...",
+    "viewAll": "Ver todos los empleos"
+  },
+  "jobs": {
+    "title": "Explorar empleos",
+    "searchPlaceholder": "Buscar por título, empresa o etiqueta...",
+    "filterByLocation": "Filtrar por ubicación",
+    "remote": "Tipo de trabajo",
+    "seniority": "Nivel de experiencia",
+    "tags": "Etiquetas",
+    "salaryMin": "Salario mínimo",
+    "resultsCount": "{count} empleo | {count} empleos",
+    "noJobs": "Ningún empleo coincide con tus filtros.",
+    "tryDifferent": "Intenta ajustar tu búsqueda o filtros.",
+    "clearFilters": "Limpiar todos los filtros",
+    "featured": "Destacado",
+    "postedAgo": "Publicado {time}",
+    "salary": "{min} – {max} {currency}",
+    "salaryFrom": "Desde {min} {currency}",
+    "salaryUpTo": "Hasta {max} {currency}",
+    "similarJobs": "Empleos similares",
+    "applyNow": "Aplicar ahora",
+    "backToJobs": "Volver a empleos"
+  },
+  "postJob": {
+    "title": "Publicar un empleo",
+    "subtitle": "Llega a miles de profesionales tech en todo el mundo.",
+    "companyName": "Nombre de la empresa",
+    "jobTitle": "Título del empleo",
+    "description": "Descripción del empleo (Markdown)",
+    "location": "Ubicación",
+    "remoteType": "Tipo de trabajo",
+    "employmentType": "Tipo de contratación",
+    "seniority": "Nivel de experiencia",
+    "tags": "Etiquetas (separadas por comas)",
+    "salaryRange": "Rango salarial",
+    "salaryMin": "Mín",
+    "salaryMax": "Máx",
+    "currency": "Moneda",
+    "applyUrl": "URL de aplicación",
+    "submit": "Promocionar por $49",
+    "validation": {
+      "required": "Este campo es obligatorio",
+      "invalidUrl": "Por favor, introduce una URL válida",
+      "minLength": "Debe tener al menos {min} caracteres"
+    }
+  },
+  "checkout": {
+    "success": "¡Pago exitoso!",
+    "successMessage": "Tu oferta de empleo será destacada y visible para miles de candidatos.",
+    "cancel": "Pago cancelado",
+    "cancelMessage": "No te preocupes — no se realizó ningún cargo. Puedes intentarlo de nuevo en cualquier momento.",
+    "backHome": "Volver al inicio"
+  },
+  "footer": {
+    "tagline": "Conectando talento con oportunidades en todo el mundo.",
+    "builtWith": "Construido con Nuxt, Vue y TypeScript."
+  },
+  "theme": {
+    "light": "Modo claro",
+    "dark": "Modo oscuro",
+    "toggle": "Cambiar tema de color"
+  },
+  "lang": {
+    "switch": "Cambiar idioma"
+  },
+  "error": {
+    "notFound": "Página no encontrada",
+    "notFoundMessage": "Lo sentimos, la página que buscas no existe.",
+    "generic": "Algo salió mal",
+    "genericMessage": "Ocurrió un error inesperado. Por favor, inténtalo de nuevo.",
+    "backHome": "Ir al inicio"
+  },
+  "remoteTypes": {
+    "onsite": "Presencial",
+    "hybrid": "Híbrido",
+    "remote": "Remoto"
+  },
+  "seniorityLevels": {
+    "junior": "Junior",
+    "mid": "Nivel medio",
+    "senior": "Senior",
+    "lead": "Líder",
+    "principal": "Principal"
+  },
+  "employmentTypes": {
+    "full-time": "Tiempo completo",
+    "part-time": "Medio tiempo",
+    "contract": "Contrato",
+    "internship": "Prácticas"
+  }
+}

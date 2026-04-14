@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "title": "JobBoard — Globale Tech-Jobs",
+    "description": "Finden Sie Remote-, Hybrid- und Vor-Ort-Tech-Stellen in über 40 Ländern"
+  },
+  "nav": {
+    "home": "Startseite",
+    "jobs": "Jobs durchsuchen",
+    "postJob": "Job veröffentlichen"
+  },
+  "common": {
+    "search": "Suchen",
+    "filters": "Filter",
+    "clear": "Löschen",
+    "apply": "Anwenden",
+    "loading": "Lädt...",
+    "noResults": "Keine Ergebnisse gefunden",
+    "showMore": "Mehr anzeigen",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "page": "Seite {n} von {total}",
+    "skipToContent": "Zum Inhalt springen"
+  },
+  "home": {
+    "hero": "Finden Sie Ihre nächste Tech-Stelle",
+    "subtitle": "Durchsuchen Sie Tausende von Tech-Jobs in über 40 Ländern — remote, hybrid oder vor Ort.",
+    "featuredJobs": "Empfohlene Jobs",
+    "searchPlaceholder": "Jobs nach Titel, Unternehmen oder Fähigkeit suchen...",
+    "viewAll": "Alle Jobs anzeigen"
+  },
+  "jobs": {
+    "title": "Jobs durchsuchen",
+    "searchPlaceholder": "Nach Titel, Unternehmen oder Tag suchen...",
+    "filterByLocation": "Nach Standort filtern",
+    "remote": "Remote-Typ",
+    "seniority": "Erfahrungsstufe",
+    "tags": "Tags",
+    "salaryMin": "Mindestgehalt",
+    "resultsCount": "{count} Job | {count} Jobs",
+    "noJobs": "Keine Jobs entsprechen Ihren Filtern.",
+    "tryDifferent": "Versuchen Sie, Ihre Suche oder Filter anzupassen.",
+    "clearFilters": "Alle Filter löschen",
+    "featured": "Empfohlen",
+    "postedAgo": "Veröffentlicht {time}",
+    "salary": "{min} – {max} {currency}",
+    "salaryFrom": "Ab {min} {currency}",
+    "salaryUpTo": "Bis {max} {currency}",
+    "similarJobs": "Ähnliche Jobs",
+    "applyNow": "Jetzt bewerben",
+    "backToJobs": "Zurück zu Jobs"
+  },
+  "postJob": {
+    "title": "Job veröffentlichen",
+    "subtitle": "Erreichen Sie Tausende von Tech-Fachleuten weltweit.",
+    "companyName": "Firmenname",
+    "jobTitle": "Jobtitel",
+    "description": "Jobbeschreibung (Markdown)",
+    "location": "Standort",
+    "remoteType": "Remote-Typ",
+    "employmentType": "Beschäftigungsart",
+    "seniority": "Erfahrungsstufe",
+    "tags": "Tags (kommagetrennt)",
+    "salaryRange": "Gehaltsspanne",
+    "salaryMin": "Min",
+    "salaryMax": "Max",
+    "currency": "Währung",
+    "applyUrl": "Bewerbungs-URL",
+    "submit": "Für 49 $ bewerben",
+    "validation": {
+      "required": "Dieses Feld ist erforderlich",
+      "invalidUrl": "Bitte geben Sie eine gültige URL ein",
+      "minLength": "Mindestens {min} Zeichen erforderlich"
+    }
+  },
+  "checkout": {
+    "success": "Zahlung erfolgreich!",
+    "successMessage": "Ihre Stellenanzeige wird hervorgehoben und für Tausende von Kandidaten sichtbar sein.",
+    "cancel": "Zahlung abgebrochen",
+    "cancelMessage": "Keine Sorge — Ihre Anzeige wurde nicht belastet. Sie können es jederzeit erneut versuchen.",
+    "backHome": "Zurück zur Startseite"
+  },
+  "footer": {
+    "tagline": "Talente weltweit mit Chancen verbinden.",
+    "builtWith": "Erstellt mit Nuxt, Vue und TypeScript."
+  },
+  "theme": {
+    "light": "Heller Modus",
+    "dark": "Dunkler Modus",
+    "toggle": "Farbschema umschalten"
+  },
+  "lang": {
+    "switch": "Sprache ändern"
+  },
+  "error": {
+    "notFound": "Seite nicht gefunden",
+    "notFoundMessage": "Entschuldigung, die gesuchte Seite existiert nicht.",
+    "generic": "Etwas ist schiefgelaufen",
+    "genericMessage": "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
+    "backHome": "Zur Startseite"
+  },
+  "remoteTypes": {
+    "onsite": "Vor Ort",
+    "hybrid": "Hybrid",
+    "remote": "Remote"
+  },
+  "seniorityLevels": {
+    "junior": "Junior",
+    "mid": "Mid-Level",
+    "senior": "Senior",
+    "lead": "Lead",
+    "principal": "Principal"
+  },
+  "employmentTypes": {
+    "full-time": "Vollzeit",
+    "part-time": "Teilzeit",
+    "contract": "Freiberuflich",
+    "internship": "Praktikum"
+  }
+}

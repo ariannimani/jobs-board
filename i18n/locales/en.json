@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "title": "JobBoard — Global Tech Jobs",
+    "description": "Find remote, hybrid, and onsite tech roles across 40+ countries"
+  },
+  "nav": {
+    "home": "Home",
+    "jobs": "Browse Jobs",
+    "postJob": "Post a Job"
+  },
+  "common": {
+    "search": "Search",
+    "filters": "Filters",
+    "clear": "Clear",
+    "apply": "Apply",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "showMore": "Show more",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {n} of {total}",
+    "skipToContent": "Skip to content"
+  },
+  "home": {
+    "hero": "Find Your Next Tech Role",
+    "subtitle": "Browse thousands of tech jobs across 40+ countries — remote, hybrid, or onsite.",
+    "featuredJobs": "Featured Jobs",
+    "searchPlaceholder": "Search jobs by title, company, or skill...",
+    "viewAll": "View All Jobs"
+  },
+  "jobs": {
+    "title": "Browse Jobs",
+    "searchPlaceholder": "Search by title, company, or tag...",
+    "filterByLocation": "Filter by location",
+    "remote": "Remote Type",
+    "seniority": "Seniority Level",
+    "tags": "Tags",
+    "salaryMin": "Minimum Salary",
+    "resultsCount": "{count} job | {count} jobs",
+    "noJobs": "No jobs match your filters.",
+    "tryDifferent": "Try adjusting your search or filters.",
+    "clearFilters": "Clear all filters",
+    "featured": "Featured",
+    "postedAgo": "Posted {time}",
+    "salary": "{min} – {max} {currency}",
+    "salaryFrom": "From {min} {currency}",
+    "salaryUpTo": "Up to {max} {currency}",
+    "similarJobs": "Similar Jobs",
+    "applyNow": "Apply Now",
+    "backToJobs": "Back to Jobs"
+  },
+  "postJob": {
+    "title": "Post a Job",
+    "subtitle": "Reach thousands of tech professionals worldwide.",
+    "companyName": "Company Name",
+    "jobTitle": "Job Title",
+    "description": "Job Description (Markdown)",
+    "location": "Location",
+    "remoteType": "Remote Type",
+    "employmentType": "Employment Type",
+    "seniority": "Seniority",
+    "tags": "Tags (comma-separated)",
+    "salaryRange": "Salary Range",
+    "salaryMin": "Min",
+    "salaryMax": "Max",
+    "currency": "Currency",
+    "applyUrl": "Apply URL",
+    "submit": "Promote for $49",
+    "validation": {
+      "required": "This field is required",
+      "invalidUrl": "Please enter a valid URL",
+      "minLength": "Must be at least {min} characters"
+    }
+  },
+  "checkout": {
+    "success": "Payment Successful!",
+    "successMessage": "Your job listing will be featured and visible to thousands of candidates.",
+    "cancel": "Payment Cancelled",
+    "cancelMessage": "No worries — your listing was not charged. You can try again anytime.",
+    "backHome": "Back to Home"
+  },
+  "footer": {
+    "tagline": "Connecting talent with opportunity worldwide.",
+    "builtWith": "Built with Nuxt, Vue, and TypeScript."
+  },
+  "theme": {
+    "light": "Light mode",
+    "dark": "Dark mode",
+    "toggle": "Toggle color theme"
+  },
+  "lang": {
+    "switch": "Change language"
+  },
+  "error": {
+    "notFound": "Page not found",
+    "notFoundMessage": "Sorry, the page you're looking for doesn't exist.",
+    "generic": "Something went wrong",
+    "genericMessage": "An unexpected error occurred. Please try again.",
+    "backHome": "Go Home"
+  },
+  "remoteTypes": {
+    "onsite": "Onsite",
+    "hybrid": "Hybrid",
+    "remote": "Remote"
+  },
+  "seniorityLevels": {
+    "junior": "Junior",
+    "mid": "Mid-Level",
+    "senior": "Senior",
+    "lead": "Lead",
+    "principal": "Principal"
+  },
+  "employmentTypes": {
+    "full-time": "Full-time",
+    "part-time": "Part-time",
+    "contract": "Contract",
+    "internship": "Internship"
+  }
+}
