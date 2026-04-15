@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const { t } = useI18n()
+useVitals()
 </script>
 
 <template>

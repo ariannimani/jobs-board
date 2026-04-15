@@ -1,6 +1,3 @@
-/**
- * Convert a string to a URL-safe kebab-case slug.
- */
 export function slugify(text: string): string {
   return text
     .toLowerCase()

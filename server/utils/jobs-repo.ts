@@ -6,7 +6,6 @@ const allJobs: Job[] = jobsData as Job[]
 export function filterJobs(query: JobsQuery): JobsResponse {
   let jobs = allJobs
 
-  // Text search (title, company, tags)
   if (query.q) {
     const q = query.q.toLowerCase()
     jobs = jobs.filter(
@@ -17,18 +16,15 @@ export function filterJobs(query: JobsQuery): JobsResponse {
     )
   }
 
-  // Location filter
   if (query.location) {
     const loc = query.location.toLowerCase()
     jobs = jobs.filter((j) => j.location.toLowerCase().includes(loc))
   }
 
-  // Remote type filter
   if (query.remote) {
     jobs = jobs.filter((j) => j.remote === query.remote)
   }
 
-  // Tags filter
   if (query.tags) {
     const tags = Array.isArray(query.tags) ? query.tags : [query.tags]
     const lowerTags = tags.map((t) => t.toLowerCase())
@@ -37,19 +33,16 @@ export function filterJobs(query: JobsQuery): JobsResponse {
     )
   }
 
-  // Seniority filter
   if (query.seniority) {
     jobs = jobs.filter((j) => j.seniority === query.seniority)
   }
 
-  // Minimum salary filter
   if (query.salaryMin !== undefined) {
     jobs = jobs.filter(
       (j) => j.salaryMax !== null && j.salaryMax >= query.salaryMin!,
     )
   }
 
-  // Sort: featured first, then by postedAt descending
   jobs = [...jobs].sort((a, b) => {
     if (a.featured !== b.featured) return a.featured ? -1 : 1
     return new Date(b.postedAt).getTime() - new Date(a.postedAt).getTime()

@@ -34,8 +34,6 @@ export type EmploymentType = z.infer<typeof EmploymentTypeSchema>
 export type Seniority = z.infer<typeof SenioritySchema>
 export type SalaryCurrency = z.infer<typeof SalaryCurrencySchema>
 
-// ---------- API Query Params ----------
-
 export const JobsQuerySchema = z.object({
   q: z.string().optional(),
   location: z.string().optional(),
@@ -48,8 +46,6 @@ export const JobsQuerySchema = z.object({
 })
 
 export type JobsQuery = z.infer<typeof JobsQuerySchema>
-
-// ---------- API Response ----------
 
 export interface JobsResponse {
   jobs: Job[]

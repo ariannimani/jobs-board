@@ -1,6 +1,3 @@
-/**
- * Format a salary value using Intl.NumberFormat, compact for large numbers.
- */
 export function formatSalary(
   value: number,
   currency: string,
@@ -14,9 +11,6 @@ export function formatSalary(
   }).format(value)
 }
 
-/**
- * Format an ISO date string as a relative time ago string.
- */
 export function formatRelativeDate(isoDate: string, locale = 'en-US'): string {
   const now = Date.now()
   const date = new Date(isoDate).getTime()
@@ -32,9 +26,6 @@ export function formatRelativeDate(isoDate: string, locale = 'en-US'): string {
   return rtf.format(-Math.floor(diffDays / 365), 'year')
 }
 
-/**
- * Format a full date using Intl.DateTimeFormat.
- */
 export function formatDate(isoDate: string, locale = 'en-US'): string {
   return new Intl.DateTimeFormat(locale, {
     year: 'numeric',
