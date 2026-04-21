@@ -28,7 +28,7 @@ const localePath = useLocalePath()
             <li>
               <NuxtLink
                 :to="localePath('/post-job')"
-                class="text-sm font-medium text-[var(--color-text-muted)] transition-colors hover:text-[var(--color-text)]"
+                class="rounded-md bg-[var(--color-primary)] px-3 py-1.5 text-sm font-medium text-white transition-colors hover:bg-[var(--color-primary-hover)]"
               >
                 {{ t('nav.postJob') }}
               </NuxtLink>
