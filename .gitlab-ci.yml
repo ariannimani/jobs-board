@@ -1,0 +1,92 @@
+image: node:22-alpine
+
+stages:
+  - install
+  - lint
+  - typecheck
+  - test
+  - build
+  - lighthouse
+
+cache:
+  key: ${CI_COMMIT_REF_SLUG}
+  paths:
+    - node_modules/
+    - .nuxt/
+
+
+install:
+  stage: install
+  script:
+    - npm ci
+  artifacts:
+    paths:
+      - node_modules/
+    expire_in: 1 hour
+
+
+lint:
+  stage: lint
+  needs: [install]
+  script:
+    - npm run lint
+
+
+typecheck:
+  stage: typecheck
+  needs: [install]
+  script:
+    - npx nuxi prepare
+    - npm run typecheck
+
+
+test:unit:
+  stage: test
+  needs: [install]
+  script:
+    - npm run test
+  artifacts:
+    when: always
+    reports:
+      junit: test-results/*.xml
+
+
+build:
+  stage: build
+  needs: [install]
+  script:
+    - npm run build
+  artifacts:
+    paths:
+      - .output/
+      - .nuxt/
+    expire_in: 1 hour
+
+
+test:e2e:
+  stage: test
+  needs: [build]
+  image: mcr.microsoft.com/playwright:v1.59.1-noble
+  script:
+    - npx playwright install --with-deps chromium
+    - npm run test:e2e
+  artifacts:
+    when: always
+    paths:
+      - playwright-report/
+    expire_in: 1 week
+
+
+lighthouse:
+  stage: lighthouse
+  needs: [build]
+  image: cypress/browsers:node-22.12.0-chrome-131.0.6778.204-1-ff-133.0.3-edge-131.0.2903.112-1
+  script:
+    - npm install -g @lhci/cli
+    - npm run lighthouse
+  artifacts:
+    when: always
+    paths:
+      - lighthouse-reports/
+    expire_in: 1 week
+  allow_failure: true
